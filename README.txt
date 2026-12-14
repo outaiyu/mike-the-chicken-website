@@ -10,6 +10,11 @@ HOW TO PUT THIS SITE ONLINE
 
 Other hosts work too: Netlify, Vercel, GitHub Pages, Cloudflare Pages — just drag the
 folder in. 
+CONTACT FORM
+contact.php sends form messages to: (not set — open contact.php and set $TO_EMAIL)
+It needs hosting that runs PHP (almost all cPanel / shared hosting does).
+On static-only hosts (Netlify, GitHub Pages) the form shows an error instead of sending.
+
 PAGES
   index.html  –  Home
   fan-projects.html  –  fan projects
