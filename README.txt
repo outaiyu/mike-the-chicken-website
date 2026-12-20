@@ -15,6 +15,7 @@ PAGES
   fan-projects.html  –  fan projects
   current-events.html  –  current events
   stuff-that-are-being-worked-on.html  –  stuff that are being worked on
+  funding.html  –  funding
 
 EDIT LATER
 Open Ashlit Builder and choose "Import" with this ZIP file (or sitewright-project.json)
